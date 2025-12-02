@@ -84,3 +84,24 @@
 <img width="855" height="101" alt="image" src="https://github.com/user-attachments/assets/a8a54d90-8bdd-42e3-8260-34611181b302" />
 
 <img width="962" height="196" alt="image" src="https://github.com/user-attachments/assets/f50974ba-4d8c-4b49-be2d-1b6e79c8e819" />
+
+# 5. How to recover corrupted block?
+## Ans:
+<img width="1158" height="613" alt="image" src="https://github.com/user-attachments/assets/2dc45351-0dff-494d-99cf-0128a28bc5c5" />
+
+# 6. How to recover dropped tablespace with RMAN?
+## Ans:
+<img width="1386" height="98" alt="image" src="https://github.com/user-attachments/assets/08a55c39-166b-4de5-b1a8-f6e6fa1bfe2a" />
+
+<img width="991" height="298" alt="image" src="https://github.com/user-attachments/assets/191f4aac-833d-43cc-89ec-244b15076c51" />
+
+<img width="1072" height="738" alt="image" src="https://github.com/user-attachments/assets/a017da9a-f733-46f2-9e43-32c37d21665d" />
+
+<img width="932" height="138" alt="image" src="https://github.com/user-attachments/assets/da537d6f-924e-446f-bf2c-6f85448fe2fd" />
+
+<img width="1010" height="371" alt="image" src="https://github.com/user-attachments/assets/f274ffe7-215a-460e-bb6c-52f2e0ab61c9" />
+
+<img width="1181" height="226" alt="image" src="https://github.com/user-attachments/assets/5a6aeaf1-6888-4eea-a550-bcf3be0e6986" />
+
+<img width="1073" height="752" alt="image" src="https://github.com/user-attachments/assets/54e579ea-6612-496f-a990-e59738b9800d" />
+
