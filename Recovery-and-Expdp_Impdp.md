@@ -67,4 +67,20 @@
 ## To verify,
 <img width="1016" height="356" alt="image" src="https://github.com/user-attachments/assets/638f4470-3df9-4699-9235-dcd1297daba6" />
 
-4. 
+# 4. How to create Recovery Catalog?
+## Ans:
+## Create tablespace and user:
+<img width="1317" height="100" alt="image" src="https://github.com/user-attachments/assets/2b9097ed-8027-4fb6-bc26-5016fdf01ec0" />
+
+<img width="1318" height="141" alt="image" src="https://github.com/user-attachments/assets/c36fadb5-71d3-4c28-9458-814857dc10b0" />
+
+<img width="707" height="235" alt="image" src="https://github.com/user-attachments/assets/fc51f7f3-0aa8-4b04-807f-768e0915cd74" />
+
+## Create the catalog using RMAN:
+<img width="1141" height="257" alt="image" src="https://github.com/user-attachments/assets/1afaec90-4958-460f-87f6-cc277b7a3e8f" />
+
+<img width="935" height="102" alt="image" src="https://github.com/user-attachments/assets/af614505-0c90-4a42-8fb3-de5e7a159f9a" />
+
+<img width="855" height="101" alt="image" src="https://github.com/user-attachments/assets/a8a54d90-8bdd-42e3-8260-34611181b302" />
+
+<img width="962" height="196" alt="image" src="https://github.com/user-attachments/assets/f50974ba-4d8c-4b49-be2d-1b6e79c8e819" />
